@@ -34,12 +34,22 @@ export SMTP_TO=recipient@server
 export SMTP_SUBJECT="Selenium Report"
 ```
 
-2. Execute your tests.
+2. Execute the tests.
 
-If you want to try running the test for this project, you should run
+- If you want to try running the test for this project, you should run
 
 ```node
 npm run dev
+```
+- If you want to try running the test for your project that use this library, you should run the script that called it.
+
+**Example of script that call this library**
+
+![image](https://user-images.githubusercontent.com/66818290/218869720-895877ce-1b71-4a88-8337-442ff7ad7318.png)
+
+
+```node
+npm run start
 ```
 
 
