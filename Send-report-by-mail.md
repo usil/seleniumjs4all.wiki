@@ -18,10 +18,52 @@ If you want to send mail with the generated report when you execute your tests, 
 | SMTP_TO                   | Recipient report for mail           |            |
 | SMTP_SUBJECT                  | Subject of mail           |   Selenium Reporter         |
 
-The principal variable is *SEND_REPORT*, this variable should be equals to <b>send</b>
+The principal variable is *SEND_REPORT*, this variable should be equals to <b>send</b> .
+
+***Example***
+
+```bash
+export SEND_REPORT=send
+export SMTP_HOST=smtp.chageme.com
+export SMTP_PORT=465
+export SMTP_USER=changeme@server
+export SMTP_PASSWORD=changeme
+export SMTP_SECURE=true
+export SMTP_TLS_CIPHERS=SSLv3
+export SMTP_TO=recipient@server
+export SMTP_SUBJECT="Selenium Report"
+```
+
+2. Execute your tests.
+
+If you want to try running the test for this project, you should run
+
+```node
+npm run dev
+```
+
 
 ## Result
 
+<SMTP_SUBJECT>:  < uuid > - status: <Failed | Success>
+
+![image](https://user-images.githubusercontent.com/66818290/218867781-ce1e5e11-21ed-4f1d-9bbb-7afb959f8bfb.png)
+
+![image](https://user-images.githubusercontent.com/66818290/218867874-c4c30ce8-2d3a-4dc7-9fa0-f405fd3060c4.png)
+
+
+## Author
+
+<table>
+  <tbody>
+    <td>
+      <img src="https://avatars.githubusercontent.com/u/66818290?s=400&u=d2f95a7497efd7fa830cf96fc2dc01120f27f3c5&v=4" width="100px;"/>
+      <br />
+      <label><a href="https://github.com/iSkyNavy">Diego Ramos</a></label>
+      <br />
+    </td>
+  </tbody>
+</table>
 
 
 
