@@ -1,9 +1,43 @@
-# Send report by mail
-
 If you want to send mail with the generated report when you execute your tests, you need ...
 
 ## Steps
 1. Create testOptions.json file.
+
+Example in `testOptions.json` file
+
+```json
+{
+  "files": [],
+  "virtualUserMultiplier": 1,
+  "reportWeb":true,
+  "reportMode": "staticDeep",
+  "columnNames": ["enterprise", "feature", "scenario"],
+  "smtp": {
+    "enableSmtpNotification": "${ENABLE_SMTP_NOTIFICATION}",
+    "smtpHost": "${SMTP_HOST}",
+    "smtpPort": "${SMTP_PORT}",
+    "smtpUser": "${SMTP_USER}",
+    "smtpPassword": "${SMTP_PASSWORD}",
+    "smtpSecure": "${SMTP_SECURE}",
+    "smtpTlsCiphers": "${SMTP_TLS_CIPHERS}",
+    "smtpSenderDisplayname": "${SMTP_SENDER_DISPLAYNAME}",
+    "smtpRecipients": "${SMTP_RECIPIENTS}",
+    "smtpSubject": "${SMTP_SUBJECT}"
+  },
+  "virtualUserSuites": [
+    {
+      "skip": false,
+      "identifier": "first-test",
+      "files": [],
+      "variables": {
+        "acmeBaseUrl": "https://acme.com",
+        "acmeApiKey": "${API_KEY}"
+      }
+    }
+  ]
+}
+
+```
 2. Export the next variables:
 
 | Variable                             | Description                                    | Default Value |
