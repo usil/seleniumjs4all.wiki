@@ -3,9 +3,8 @@
 If you want to send mail with the generated report when you execute your tests, you need ...
 
 ## Steps
-1. Export the next variables:
-
-# Send Report for Mail
+1. Create testOptions.json file.
+2. Export the next variables:
 
 | Variable                             | Description                                    | Default Value |
 | ------------------------------------ | ---------------------------------------------- | ------------- |
@@ -37,7 +36,7 @@ export SMTP_SUBJECT="Selenium Report"
 export SMTP_SENDER_DISPLAYNAME=wonka
 ```
 
-2. Execute the tests.
+3. Execute the tests.
 
 - If you want to try running the test for this project, you should run
 
