@@ -25,16 +25,6 @@ The principal variable is *ENABLE_SMTP_NOTIFICATION*, this variable should be eq
 ***Example***
 
 ```bash
-export SEND_REPORT=send
-export SMTP_HOST=smtp.chageme.com
-export SMTP_PORT=465
-export SMTP_USER=changeme@server
-export SMTP_PASSWORD=changeme
-export SMTP_SECURE=true
-export SMTP_TLS_CIPHERS=SSLv3
-export SMTP_TO=recipient@server
-export SMTP_SUBJECT="Selenium Report"
-
 export ENABLE_SMTP_NOTIFICATION=true
 export SMTP_HOST=smtp.host.com
 export SMTP_PORT=465
