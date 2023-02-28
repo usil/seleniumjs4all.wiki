@@ -58,7 +58,7 @@ npm run start
 
 ## Result
 
-<SMTP_SUBJECT>:  < uuid > - status: <Failed | Success>
+<SMTP_SUBJECT>: # suite-identifier -  < uuid > - status: <Failed | Success>
 
 ![image](https://user-images.githubusercontent.com/66818290/218867781-ce1e5e11-21ed-4f1d-9bbb-7afb959f8bfb.png)
 
