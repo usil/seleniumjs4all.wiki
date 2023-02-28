@@ -93,10 +93,8 @@ npm run start
 
 <SMTP_SUBJECT>: # suite-identifier -  < uuid > - status: <Failed | Success>
 
-![image](https://user-images.githubusercontent.com/66818290/218867781-ce1e5e11-21ed-4f1d-9bbb-7afb959f8bfb.png)
-
-![image](https://user-images.githubusercontent.com/66818290/218867874-c4c30ce8-2d3a-4dc7-9fa0-f405fd3060c4.png)
-
+![image](https://user-images.githubusercontent.com/66818290/221718619-ceb58803-6f45-40dd-9384-07318ef21b2f.png)
+![image](https://user-images.githubusercontent.com/66818290/221718538-ec56d204-7ca0-4a4a-8eda-90db42e98ce9.png)
 
 ## Author
 
