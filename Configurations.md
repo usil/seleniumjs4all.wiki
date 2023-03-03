@@ -9,3 +9,5 @@ the parameter ```--window-size=width,heigth```
     "--window-size=2200,1600"
 ]
 ```
+
+***Nota: This parameter is not mandatory, if you do not use it your screen will take a standard size***
