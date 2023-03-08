@@ -14,6 +14,7 @@ Example in `testOptions.json` file
   "columnNames": ["enterprise", "feature", "scenario"],
   "smtp": {
     "enableSmtpNotification": "${ENABLE_SMTP_NOTIFICATION}",
+    "disableMailNotificationOnSuccess": "${DISABLE_MAIL_NOTIFICATION_ON_SUCCESS}",
     "smtpHost": "${SMTP_HOST}",
     "smtpPort": "${SMTP_PORT}",
     "smtpUser": "${SMTP_USER}",
@@ -43,6 +44,7 @@ Example in `testOptions.json` file
 | Variable                             | Description                                    | Default Value |
 | ------------------------------------ | ---------------------------------------------- | ------------- |
 | ENABLE_SMTP_NOTIFICATION                  | If you want to send mail with report, this variable should be equals to <b>true</b>               |           |
+| DISABLE_MAIL_NOTIFICATION_ON_SUCCESS                  | If the test result is successful and this parameter is equal to <b>true</b>, the report will not be mailed.    |           |
 | SMTP_HOST                   | Sender identifier               |           |
 | SMTP_PORT                   | Communication endpoint that defines the routing of email transactions               |           |
 | SMTP_USER                   | User of your mail server               |            |
@@ -59,6 +61,7 @@ The principal variable is *ENABLE_SMTP_NOTIFICATION*, this variable should be eq
 
 ```bash
 export ENABLE_SMTP_NOTIFICATION=true
+export DISABLE_MAIL_NOTIFICATION_ON_SUCCESS=false
 export SMTP_HOST=smtp.host.com
 export SMTP_PORT=465
 export SMTP_USER=changeme
@@ -91,7 +94,7 @@ npm run start
 
 ## Result
 
-<SMTP_SUBJECT>: # suite-identifier -  < uuid > - status: <Failed | Success>
+< RESULT EMOJI > <SMTP_SUBJECT>: # suite-identifier -  < uuid > - status: <Failed | Success>
 
 ![image](https://user-images.githubusercontent.com/66818290/221718619-ceb58803-6f45-40dd-9384-07318ef21b2f.png)
 ![image](https://user-images.githubusercontent.com/66818290/221718538-ec56d204-7ca0-4a4a-8eda-90db42e98ce9.png)
