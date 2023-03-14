@@ -21,6 +21,7 @@ npm run start
 ```
 
 ## Chromium & Windows
+- List of chromium versions to download https://chromium.cypress.io/
 
 ```bash
 npm uninstall chromedriver
