@@ -8,14 +8,8 @@ the parameter ```--window-size=width,heigth```
 {
   "options": {
     "addArguments": [
-      "--log-level=1",
-      "--no-sandbox",
-      "--disable-gpu",
-      "--disable-dev-shm-usage",
-      "--headless",
       "--window-size=2200,1600"
-    ],
-    "setChromeBinaryPath": "C:\\Users\\Usuario\\AppData\\Local\\Chromium\\Application\\chrome.exe"
+    ]
   }
 }
 ```
