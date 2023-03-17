@@ -31,3 +31,18 @@ the parameter ```setChromeBinaryPath```
 ```
 
 ***Note: This parameter is not mandatory***
+
+# CUSTOM SUBJECT ON REPORT BY MAIL
+
+If you want to customize its subject, you need to add in your ```testOptions.json``` in the **smt** object the variable ```customEmailSubjectPattern```
+
+### Example
+```json
+{
+  ...,
+  "smtp": {
+    ...,
+    "customEmailSubjectPattern": "Subject report"
+  },
+}
+```
