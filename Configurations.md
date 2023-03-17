@@ -83,5 +83,15 @@ If you want to customize its subject, you need to add in your ```testOptions.jso
   },
 }
 ```
+- Text, variables and eviroments variables.
+```json
+{
+  ...,
+  "smtp": {
+    ...,
+    "customEmailSubjectPattern": "Subject report ${emojiUnicode} - ${virtualUserSuiteIdentifier} By ${env:USER_DEFAULT} with id ${env:userId}"
+  },
+}
+```
 
 ***Note: If the custom variable does not exist, it is null, or "", the default subject will be ```${emojiUnicode} Selenium Reporter: #${virtualUserSuiteIdentifier} - ${testExecutionIdentifier} - status: ${status}`***
