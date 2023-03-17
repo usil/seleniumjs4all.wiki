@@ -46,3 +46,27 @@ If you want to customize its subject, you need to add in your ```testOptions.jso
   },
 }
 ```
+## Variables
+
+<table>
+    <tr> 
+        <th>Variable</th>
+        <th>Description</th>
+    </tr>
+    <tr> 
+        <td>emojiUnicode</td>
+        <td>Emoji in Unicode format</td>
+    </tr>
+    <tr> 
+        <td>status</td>
+        <td>result status of the entire test</td>
+     </tr>
+     <tr> 
+        <td>virtualUserSuiteIdentifier</td>
+        <td>name by which the entire test is identified</td>
+     </tr>
+     <tr> 
+        <td>testExecutionIdentifier</td>
+        <td>randomly generated identifier</td>
+     </tr>
+</table>
