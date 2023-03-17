@@ -22,8 +22,7 @@ Example in `testOptions.json` file
     "smtpSecure": "${SMTP_SECURE}",
     "smtpTlsCiphers": "${SMTP_TLS_CIPHERS}",
     "smtpSenderDisplayname": "${SMTP_SENDER_DISPLAYNAME}",
-    "smtpRecipients": "${SMTP_RECIPIENTS}",
-    "smtpSubject": "${SMTP_SUBJECT}"
+    "smtpRecipients": "${SMTP_RECIPIENTS}"
   },
   "virtualUserSuites": [
     {
@@ -53,7 +52,6 @@ Example in `testOptions.json` file
 | SMTP_TLS_CIPHERS                   | Are algorithms that help secure network connections that use Transport Layer Security               |    SSLv3        |
 | SMTP_SENDER_DISPLAYNAME                   | It is the alias of the transmitter           |            |
 | SMTP_RECIPIENTS                   | Recipient report for mail, It can be multiple and separated by  '', ''            |            |
-| SMTP_SUBJECT                  | Subject of mail           |   Selenium Reporter         |
 
 The principal variable is *ENABLE_SMTP_NOTIFICATION*, this variable should be equals to <b>true</b> .
 
@@ -69,7 +67,6 @@ export SMTP_PASSWORD=changeme
 export SMTP_SECURE=true
 export SMTP_TLS_CIPHERS=SSLv3
 export SMTP_RECIPIENTS="user1@gmail.com, user2@outlook.com"
-export SMTP_SUBJECT="Selenium Report"
 export SMTP_SENDER_DISPLAYNAME=wonka
 ```
 
@@ -98,6 +95,21 @@ npm run start
 
 ![image](https://user-images.githubusercontent.com/66818290/221718619-ceb58803-6f45-40dd-9384-07318ef21b2f.png)
 ![image](https://user-images.githubusercontent.com/66818290/221718538-ec56d204-7ca0-4a4a-8eda-90db42e98ce9.png)
+
+## Custom subject on report by mail
+
+If you want to customize its subject, you need to add in your ```testOptions.json``` in the smt object the variable ```customEmailSubjectPattern```
+
+### Example
+```json
+{
+  ...,
+  "smtp": {
+    ...,
+    "customEmailSubjectPattern": "Subject report"
+  },
+}
+```
 
 ## Author
 
