@@ -1,3 +1,5 @@
+# Send report by mail
+
 If you want to send mail with the generated report when you execute your tests, you need ...
 
 ## Steps
@@ -7,7 +9,7 @@ Example in `testOptions.json` file
 
 ```json
 {
-  "files": [],
+  "filterByTestName": [],
   "virtualUserMultiplier": 1,
   "reportWeb":true,
   "reportMode": "staticDeep",
@@ -28,7 +30,7 @@ Example in `testOptions.json` file
     {
       "skip": false,
       "identifier": "first-test",
-      "files": [],
+      "filterByTestName": [],
       "variables": {
         "acmeBaseUrl": "https://acme.com",
         "acmeApiKey": "${API_KEY}"

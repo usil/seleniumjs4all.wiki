@@ -1,3 +1,5 @@
+# One click usage
+
 ## Requirements
 
 - nodejs >= 16
