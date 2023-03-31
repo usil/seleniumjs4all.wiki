@@ -30,8 +30,7 @@ It is a field that only acept a regex.
 
 ![image](https://user-images.githubusercontent.com/66818290/229245756-6377efe0-d8c3-4144-8a44-cd166e221e8d.png)
 
-![image](https://user-images.githubusercontent.com/66818290/229245937-ef9ce0d5-6bc9-4612-940d-1c6200ad87db.png)
-
+![image](https://user-images.githubusercontent.com/66818290/229251251-2406c76f-a566-40d4-8c69-1c346b003f89.png)
 
 
 ### Example
