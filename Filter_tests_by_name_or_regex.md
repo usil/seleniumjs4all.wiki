@@ -26,9 +26,6 @@ When you start the test, it will only apply to name tests that match the sent re
 
 <br />
 
-***Note: filterByRegexTestName and filterByTestName fields are mutually exclusive***
+***Note: filterByRegexTestName and filterByTestName fields are mutually exclusive, if you try to put both , there will be an error***
 
-## Examples
-
-### - testOptions.json with filterByTestName
 
