@@ -7,6 +7,15 @@ To use this feature, you need to add ***filterByTestName*** or ***filterByRegexT
 
 It is a field that only acept an array of strings.
 
+This field can go in the root of testOptions.json, within the array of virtualUserSuites objects, or defined within your .env file as FILTERED_FILES
+
+![image](https://user-images.githubusercontent.com/66818290/229244801-0e5efa3c-6da0-4b6d-8d6e-935ef12c15fb.png)
+
+![image](https://user-images.githubusercontent.com/66818290/229244844-31ed3943-728d-447a-9928-39701e1fef67.png)
+
+![image](https://user-images.githubusercontent.com/66818290/229245375-6ae676d1-011e-4e06-a163-c9b15c0b8c5c.png)
+
+
 ### Example
 ```bash
 ["hello.test.js", "random.test.js"]
