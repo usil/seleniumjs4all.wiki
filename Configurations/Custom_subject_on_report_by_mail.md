@@ -62,6 +62,6 @@ If you want to customize its subject, you need to add in your ```testOptions.jso
 
 ***Note: If the custom variable does not exist, it is null, or "", the default subject will be***
 ```text
-${emojiUnicode} Selenium Reporter: #${virtualUserSuiteIdentifier} - ${testExecutionIdentifier} - status: ${status}`
+${emojiUnicode} Selenium Reporter: #${virtualUserSuiteIdentifier} - ${testExecutionIdentifier} - status: ${status}
 
 ``` 
