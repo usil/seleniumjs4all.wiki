@@ -11,6 +11,8 @@
 - [[Custom subject on report by mail|Custom_subject_on_report_by_mail]]
 - [[Modify screen size|Modify_screen_size]]
 - [[Modify chrome binary path|Modify_chrome_binary_path]]
+- [[Filter test by name or regex|Filter_modified_by_name_or_regex]]
+
 
 
 ## Docker
