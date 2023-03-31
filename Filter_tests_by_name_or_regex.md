@@ -26,6 +26,14 @@ When you start the test, it will only apply to the name tests "hello.test.js" an
 
 It is a field that only acept a regex.
 
+![image](https://user-images.githubusercontent.com/66818290/229245808-e983995f-8e71-43b6-8ceb-6d1f9a0163ca.png)
+
+![image](https://user-images.githubusercontent.com/66818290/229245756-6377efe0-d8c3-4144-8a44-cd166e221e8d.png)
+
+![image](https://user-images.githubusercontent.com/66818290/229245937-ef9ce0d5-6bc9-4612-940d-1c6200ad87db.png)
+
+
+
 ### Example
 ```regex
 "^.+\\.read\\.test\\.js$"
