@@ -100,18 +100,7 @@ npm run start
 
 ## Custom subject on report by mail
 
-If you want to customize its subject, you need to add in your ```testOptions.json``` in the smt object the variable ```customEmailSubjectPattern```
-
-### Example
-```json
-{
-  ...,
-  "smtp": {
-    ...,
-    "customEmailSubjectPattern": "Subject report"
-  },
-}
-```
+**More information about custom subject on report by mail [here](https://github.com/usil/seleniumjs4all/wiki/Custom_subject_on_report_by_mail)**
 
 ## Author
 
