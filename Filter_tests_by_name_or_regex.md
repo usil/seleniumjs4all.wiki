@@ -7,7 +7,9 @@ To use this feature, you need to add ***filterByTestName*** or ***filterByRegexT
 
 It is a field that only acept an array of strings.
 
-This field can go in the root of testOptions.json, within the array of virtualUserSuites objects, or defined within your .env file as FILTERED_FILES
+This field can go in the root of testOptions.json or in the
+virtualUserSuites objects. Also you can defined it in your .env file as 
+FILTERED_FILES
 
 ![image](https://user-images.githubusercontent.com/66818290/229244801-0e5efa3c-6da0-4b6d-8d6e-935ef12c15fb.png)
 
@@ -25,7 +27,10 @@ When you start the test, it will only apply to the name tests "hello.test.js" an
 ## filterByRegexTestName
 
 It is a field that only acept a regex.
-This field can go in the root of testOptions.json, within the array of virtualUserSuites objects, or defined within your .env file as FILTER_BY_REGEX_TEST_NAME
+
+This field can go in the root of testOptions.json or in the  
+virtualUserSuites objects. Also you can defined it in your .env file as 
+FILTER_BY_REGEX_TEST_NAME
 
 ![image](https://user-images.githubusercontent.com/66818290/229245808-e983995f-8e71-43b6-8ceb-6d1f9a0163ca.png)
 
