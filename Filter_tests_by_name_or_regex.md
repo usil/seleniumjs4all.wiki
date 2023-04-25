@@ -25,6 +25,7 @@ When you start the test, it will only apply to the name tests "hello.test.js" an
 ## filterByRegexTestName
 
 It is a field that only acept a regex.
+This field can go in the root of testOptions.json, within the array of virtualUserSuites objects, or defined within your .env file as FILTER_BY_REGEX_TEST_NAME
 
 ![image](https://user-images.githubusercontent.com/66818290/229245808-e983995f-8e71-43b6-8ceb-6d1f9a0163ca.png)
 
