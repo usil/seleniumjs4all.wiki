@@ -27,6 +27,8 @@
 
 - [[Send report by mail|Send_report_by_mail]]
 - [[Geneate browserOptions.json and testOptions.json|Generate_browser_test_options]]
+- [[Reconized identifiers in a test|Ids_on_test]]
+
 
 
 ## Troubleshooting
