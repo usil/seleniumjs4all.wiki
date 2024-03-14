@@ -1,0 +1,1 @@
+Occurs when I delete the --headless param
