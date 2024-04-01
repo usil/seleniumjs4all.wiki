@@ -4,7 +4,8 @@
 
 ## Browsers
 
-- [[Browsers]]
+- [[Chrome|Chrome]]
+- [[Firefox|Firefox]]
 
 ## Configurations
 
