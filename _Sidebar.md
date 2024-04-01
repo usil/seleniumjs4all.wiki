@@ -13,6 +13,8 @@
 - [[Modify screen size|Modify_screen_size]]
 - [[Modify chrome binary path|Modify_chrome_binary_path]]
 - [[Filter test by name or regex|Filter_tests_by_name_or_regex]]
+- [[Custom settings location|Custom_settings_location]]
+
 
 ## Secrets
 

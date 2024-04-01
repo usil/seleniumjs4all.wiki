@@ -38,5 +38,13 @@ Just expose or inject them before the test execution. Linux sample:
 
 ```
 export API_KEY="changeme"
-export SMTP_PASSWORD="123456"
+export ENABLE_SMTP_NOTIFICATION=true
+export DISABLE_MAIL_NOTIFICATION_ON_SUCCESS=false
+export SMTP_HOST=smtp.chageme.com
+export SMTP_PORT=465
+export SMTP_USER=changeme@server
+export SMTP_PASSWORD=changeme
+export SMTP_SECURE=true
+export SMTP_TLS_CIPHERS=SSLv3
+export SMTP_RECIPIENTS=recipient@server
 ```
