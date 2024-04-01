@@ -13,7 +13,9 @@
 - [[Modify chrome binary path|Modify_chrome_binary_path]]
 - [[Filter test by name or regex|Filter_tests_by_name_or_regex]]
 
+## Webdrivers
 
+- [[Chrome/Chromiun Driver|ChromeDriver]]
 
 ## Docker
 
@@ -34,6 +36,8 @@
 ## Troubleshooting
 
 - [[Unknown_error_cannot_find chrome binary|Unknown_error_cannot_find_chrome_binary]]
+- [[This version of ChromeDriver only supports|This_version_of_ChromeDriver_only_supports]]
+- [[DevToolsActivePort file doesn't exist|DevToolsActivePort_file_doesnt_exist]]
 - [[Unknown error session deleted because page crash tab crashed|Unknown_error_session_deleted_because_page_crash_tab_crashed]]
 - [[Version of chrome driver|Version_of_chrome_driver]]
 
