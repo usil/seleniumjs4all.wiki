@@ -5,7 +5,7 @@
 ## Browsers
 
 - [[Chrome|Chrome]]
-- [[Chromiun|Chromiun]]
+- [[Chromium|Chromium]]
 - [[Firefox|Firefox]]
 
 ## Configurations
