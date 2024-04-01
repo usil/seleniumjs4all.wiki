@@ -6,4 +6,4 @@ If your chrome is updated with the latest version, check this web to search an e
 
 Older versions, here
 
-https://chromedriver.chromium.org/downloads
+- https://chromedriver.chromium.org/downloads
