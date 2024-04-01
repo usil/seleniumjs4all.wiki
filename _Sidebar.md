@@ -14,6 +14,10 @@
 - [[Modify chrome binary path|Modify_chrome_binary_path]]
 - [[Filter test by name or regex|Filter_tests_by_name_or_regex]]
 
+## Secrets
+
+- [[Secrets|Secrets]]
+
 ## Webdrivers
 
 - [[Chrome/Chromiun Driver|ChromeDriver]]
