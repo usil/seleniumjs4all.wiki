@@ -8,3 +8,8 @@ apt install -y /tmp/chrome.deb
 rm /tmp/chrome.deb
 /opt/google/chrome/chrome --version
 ```
+
+# Get exact past versions
+
+- https://chromereleases.googleblog.com/2023/01/
+- 
